@@ -181,6 +181,8 @@ With interpolated ground truth, the repaired version gives 0.593 / 0.307 / 0.905
 
 A fixed seed alone is not enough: the threads fill the points of each cell in a different order, so the same random index selects another point.
 
+**Run of the demo in this branch** (unchanged upstream code, default options, 16.5 minutes): released parameters, rQrs on, 60173 m (not met); `float_or_fixed:=false`, rQrs on, 0.269 m; without quantization 0.305 m with rQrs and 0.309 m without. With interpolated ground truth: 0.184, 0.216 and 0.207 m. `RESULT: PASS`, because the exit code covers only the last two. A build from a fresh clone, with only the released parameters and `STRICT=1`, diverged as well and ended in `RESULT: FAIL`, as expected. With these runs included, the means without quantization are 0.299 m with rQrs and 0.300 m without (four runs each), and 0.236 and 0.192 m with interpolated ground truth.
+
 ## Reviewer note (2026-12-24)
 
 - All 20 ATE values (both evaluators) were recomputed from the raw trajectories with an own script: equal to the last digit shown. The 8-bit quantizer was emulated from its source lines: 1.5 becomes 7.05e-38 and 20 becomes 1.18e-37, while 16 bits is exact.
