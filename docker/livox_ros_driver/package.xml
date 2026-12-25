@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>livox_ros_driver</name>
+  <version>2.6.0</version>
+  <description>Message-only stand-in for the Livox ROS driver (CustomMsg, CustomPoint).</description>
+  <maintainer email="noreply@example.com">osrr</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>message_generation</build_depend>
+  <depend>std_msgs</depend>
+  <exec_depend>message_runtime</exec_depend>
+</package>
